@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>A Family History</title>
+<style>
+@font-face{font-family:"EB Garamond";src:url("garamond.woff2") format("woff2");font-weight:400 800;font-display:swap}
+:root{--paper:#f6f2e9;--sheet:#fbf8f1;--ink:#1e1a16;--soft:#5d5348;--brass:#a67a34;--deep:#1d2c3e;--on:#f6f2e9;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--paper:#1c1a17;--sheet:#24211d;--ink:#e9e1d3;--soft:#b5a996;--deep:#e9e1d3;--on:#1c1a17}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.25rem/1.5 "EB Garamond",Georgia,serif}
+main{max-width:25rem;margin:0 auto;padding:22vh 1.25rem 2rem}
+h1{font-size:2.6rem;font-weight:500;line-height:1.1;margin:0;padding-bottom:1.1rem;border-bottom:1px solid var(--brass)}
+p{margin:1.1rem 0}
+label{color:var(--soft)}
+.row{display:flex;gap:.5rem;margin:.35rem 0}
+input{flex:1;min-width:0;font:inherit;padding:.5rem .7rem;background:var(--sheet);color:var(--ink);border:1px solid var(--soft);border-radius:2px}
+button{font:inherit;padding:.5rem 1.2rem;background:var(--deep);color:var(--on);border:0;border-radius:2px;cursor:pointer}
+button:disabled{opacity:.6}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+#m{min-height:1.5em}
+</style>
+</head>
+<body>
+<main>
+  <h1>A Family History</h1>
+  <p id="m" role="status" aria-live="polite"></p>
+  <form id="f">
+    <input type="text" name="username" autocomplete="username" value="family" hidden>
+    <label for="p">Password</label>
+    <div class="row"><input id="p" name="password" type="text" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" required><button id="b">Open</button></div>
+  </form>
+  <noscript><p>This page needs JavaScript to open.</p></noscript>
+</main>
+<script src="vault.js"></script><script src="lock.js"></script>
+</body>
+</html>

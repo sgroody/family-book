@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>A Family History</title>
+<script>
+// A hard refresh skips the unlocking step, so send book addresses back through the front page.
+var m = location.pathname.match(/^(.*?\/)book(\/.*)?$/);
+location.replace(m ? m[1] + '?next=' + encodeURIComponent(m[1] + 'book' + (m[2] || '/') + location.search) + location.hash : '/family-book/');
+</script>
